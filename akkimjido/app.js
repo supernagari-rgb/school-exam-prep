@@ -9,8 +9,9 @@
 
   var AC = window.AKKIM_CARDS;
 
-  var BUILD_KEY = '__KAKAO_MAPS_JS_KEY__';
-  var HAS_BUILD_KEY = BUILD_KEY.indexOf('__KAKAO') !== 0;
+  var keyMeta = document.querySelector('meta[name="akkimjido-kakao-key"]');
+  var BUILD_KEY = keyMeta ? (keyMeta.getAttribute('content') || '').trim() : '';
+  var HAS_BUILD_KEY = BUILD_KEY.length >= 16 && BUILD_KEY.indexOf('__KAKAO') !== 0;
   var DOMAIN_HINT = location.protocol === 'https:' ? location.origin : 'https://supernagari-rgb.github.io';
 
   var PRESETS = [
