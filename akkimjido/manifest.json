@@ -1,0 +1,17 @@
+{
+  "name": "아낌지도 — 주변 카드 혜택 실시간 지도",
+  "short_name": "아낌지도",
+  "description": "실시간 카카오맵으로 주변 매장을 찾고, 내 카드·간편결제 기준 예상 혜택을 지도에서 바로 확인하세요.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F9",
+  "theme_color": "#00B2A9",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
